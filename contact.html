@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Berk kepilli hyzmat</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Berk kepilli hyzmat Logo">
+                    <h1>Berk kepilli hyzmat</h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 2rem;">
+                    <nav class="nav">
+                        <a href="index.html" data-i18n="home">Home</a>
+                        <a href="about.html" data-i18n="about">About</a>
+                        <a href="services.html" data-i18n="services">Services</a>
+                        <a href="projects.html" data-i18n="projects">Projects</a>
+                        <a href="contact.html" data-i18n="contact">Contact</a>
+                    </nav>
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="ru">РУ</button>
+                        <button class="lang-btn" data-lang="tk">TK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-hero">
+        <h2>Contact Us</h2>
+        <p>Get in touch with our team for project inquiries and consultations</p>
+    </section>
+
+    <main class="container">
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>📍 Headquarters</h3>
+                    <p>Balkanabat</p>
+                    <p>Turkmenistan</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📞 Phone</h3>
+                    <p>General: +993 65 542458</p>
+                    <p>Available during business hours</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>✉️ Email</h3>
+                    <p>bkh@sanly.tm</p>
+                    <p>Rapid response to inquiries</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🕐 Business Hours</h3>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM (Turkmenistan Time)</p>
+                    <p>Saturday: 10:00 AM - 2:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="form-section">
+            <h2>Send us a Message</h2>
+            <p>Have project inquiries? We'd love to hear from you. Fill out the form below and our team will get back to you promptly.</p>
+            
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company Name</label>
+                    <input type="text" id="company" name="company" placeholder="Your company/organization">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+993-XX-XXX-XXXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject...</option>
+                        <option value="energy-facility">Energy Facility Project</option>
+                        <option value="metal-structures">Metal Structures</option>
+                        <option value="oil-gas">Oil & Gas Infrastructure</option>
+                        <option value="project-management">Project Management</option>
+                        <option value="consultation">Consultation Services</option>
+                        <option value="quote">Request Quote</option>
+                        <option value="other">Other Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Project Details / Message *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Please describe your project requirements or inquiry in detail..."></textarea>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="subscribe" name="subscribe">
+                    <label for="subscribe">I'd like to receive updates and information about Berk kepilli hyzmat</label>
+                </div>
+
+                <button type="submit" class="submit-button">Send Inquiry</button>
+            </form>
+        </section>
+
+        <!-- Why Work With Us -->
+        <section class="content-section">
+            <h2>Why Choose Berk kepilli hyzmat?</h2>
+            <div class="why-us-grid">
+                <div class="why-card">
+                    <h4>✓ Local Expertise</h4>
+                    <p>Deep understanding of Turkmenistan's market and regulatory environment</p>
+                </div>
+                <div class="why-card">
+                    <h4>✓ Proven Track Record</h4>
+                    <p>100+ successfully completed projects across energy and infrastructure sectors</p>
+                </div>
+                <div class="why-card">
+                    <h4>✓ Integrated Solutions</h4>
+                    <p>In-house capabilities for design, engineering, manufacturing, and construction</p>
+                </div>
+                <div class="why-card">
+                    <h4>✓ Quality Assurance</h4>
+                    <p>Rigorous quality control and transparent risk management at every project phase</p>
+                </div>
+                <div class="why-card">
+                    <h4>✓ Transparent Pricing</h4>
+                    <p>Competitive and flexible financial schemes with clear project timelines</p>
+                </div>
+                <div class="why-card">
+                    <h4>✓ Certified Team</h4>
+                    <p>Experienced specialists with expertise in high-tech industrial facilities</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="content-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-section">
+                <div class="faq-item">
+                    <h4>How do I request a quote for my project?</h4>
+                    <p>You can submit a project inquiry through this contact form or call us directly. Our team will review your requirements and provide a detailed quote.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What types of projects do you specialize in?</h4>
+                    <p>We specialize in energy facilities, metal structures, oil and gas infrastructure restoration, and integrated project management.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Do you offer maintenance services after project completion?</h4>
+                    <p>Yes, we provide comprehensive post-commissioning maintenance and technical support services.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What is your typical project timeline?</h4>
+                    <p>Project duration depends on scope and complexity. We'll provide detailed timelines during the feasibility study phase.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can you handle projects internationally?</h4>
+                    <p>Our primary focus is Turkmenistan, but we can discuss partnerships for international opportunities.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>What qualifications do your team members have?</h4>
+                    <p>Our team consists of certified specialists with extensive experience in high-tech industrial and energy facility construction.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Berk kepilli hyzmat</h4>
+                    <p>Your trusted partner for energy and infrastructure solutions in Turkmenistan.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html" data-i18n="services">Services</a></li>
+                        <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                        <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: bkh@sanly.tm</p>
+                    <p>Phone: +993 65 542458</p>
+                    <p>Location: Balkanabat, Turkmenistan</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025-2026 Berk kepilli hyzmat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
